@@ -39,7 +39,7 @@ lazy val common = project
       "org.typelevel"     %% "cats-core"              % "2.0.0",
       "com.github.cb372"  %% "cats-retry-core"        % "0.3.0",
       "com.github.cb372"  %% "cats-retry-cats-effect" % "0.3.0",
-      "com.chuusai"       %% "shapeless"              % "2.3.3" ,
+      "com.chuusai"       %% "shapeless"              % "2.3.13" ,
 
     )
   )
